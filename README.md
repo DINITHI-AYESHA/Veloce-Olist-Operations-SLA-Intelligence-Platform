@@ -33,6 +33,7 @@ Olist operates a nationwide marketplace connecting independent small businesses 
 ├── assets/                   # Architecture diagrams, wireframes, and UI screenshots
 ├── .gitignore                # Excludes large CSVs and Power BI temp files
 └── README.md                 # Project executive summary
+```
 
 ---
 
